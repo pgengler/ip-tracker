@@ -6,7 +6,7 @@ gem 'rake'
 gem 'sinatra', '~> 4.0'
 gem 'sinatra-activerecord'
 gem 'pg'
-gem 'puma', '8.0.2'
+gem 'puma', '8.0.4'
 gem 'rackup'
 
 group :development do
